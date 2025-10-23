@@ -1,0 +1,57 @@
+"Give me your elevator pitch.",
+"Who is Mridul Rao?",
+"Summarize your background in thirty seconds.",
+"What kind of AI work do you specialize in?",
+"Quick intro about yourself."
+"What are you working on right now?",
+"Describe your role at the stealth startup.",
+"How did you reduce voice agent latency?",
+"Tell me about scaling concurrent calls and uptime.",
+"How did you improve call handling time?"
+"What programming languages and frameworks do you use?",
+"List your core ML and infra skills.",
+"What tools do you use for LLM fine tuning?",
+"What’s your experience with Docker and Kubernetes?",
+"Tell me about your data and streaming stack."
+"What’s your voice agent stack?",
+"How do you integrate SIP and IVR with agents?",
+"Explain your approach to RAG for large knowledge bases.",
+"How do you handle conversational memory and caching?",
+"How do you optimize latency end to end?"
+"Where are you studying and what are your courses?",
+"Tell me about your USC program.",
+"What classes in ML or AI have you taken?",
+"What’s your undergraduate background?"
+"What is the VVA project?",
+"Walk me through your voice based IT support agents.",
+"How did you boost IT document query accuracy?",
+"How did you integrate AudioHooks or SIP?",
+"What architecture gave you 99.9 percent uptime?"
+"What is the Popo booking chatbot?",
+"How did you cut manual booking steps?",
+"What APIs did you integrate for reservations?"
+"Explain PersonaConnect.",
+"How do you use multiple agent personalities for testing?",
+"What did you learn from synthetic data generation?"
+"Describe your YouTube RAG project.",
+"How do you do contextual QA on transcripts?",
+"What did you deploy with FastAPI and Docker?"
+"What is your teaching assistant multimodal RAG?",
+"How do Llava and Whisper fit into it?",
+"How did you integrate with Llama three?"
+"Tell me about your low resource machine translation work.",
+"How accurate was your Garhwali translation model?",
+"What role did MuRIL play?"
+"What did you do at Samsung Prism?",
+"How did you keep accuracy high on edge devices?",
+"Tell me about your entity intent dataset and BERT model.",
+"What was the Android integration for?"
+"What did you do at Fuzolo?",
+"How did you use time series data for pricing?",
+"How did you improve customer targeting?"
+"What awards or leadership roles do you have?",
+"Tell me about your ICASIS paper.",
+"What did you do as IEEE Student Chapter Chair?"
+"How can I contact you?",
+"Share your LinkedIn and GitHub.",
+"What’s your email address?"
