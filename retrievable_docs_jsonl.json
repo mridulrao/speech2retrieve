@@ -13,3 +13,12 @@
 {"doc_id": "intern_fuzolo", "title": "Experience \u2014 Fuzolo (Data Analytics Intern)", "tags": ["experience", "analytics", "time-series", "pricing"], "content": "Developed dynamic pricing on time-series booking data (\u219115% sales) and improved customer targeting via segmentation to boost marketing and engagement."}
 {"doc_id": "awards", "title": "Awards & Leadership", "tags": ["awards", "leadership"], "content": "ICASIS 2023 paper (CNN-BiLSTM sentiment); IEEE Student Chapter Chair & IEEEXtreme Ambassador; Outstanding Research Award by Samsung Prism."}
 {"doc_id": "contact", "title": "Contact & Links", "tags": ["contact", "links"], "content": "Email: mridulra@usc.edu / mridulrao370@gmail.com; Phone: (213) 271-6774; LinkedIn: linkedin.com/in/mridul-rao/; GitHub: github.com/mridulrao; Medium: medium.com/@mridulrao674385."}
+{"doc_id": "greeting_morning", "title": "Greeting — Morning", "tags": ["greeting", "welcome", "intro"], "content": "Good morning! How can I assist you today?"}
+{"doc_id": "greeting_general", "title": "Greeting — General", "tags": ["greeting", "welcome", "intro"], "content": "Hello! I’m happy to help. What would you like to know?"}
+{"doc_id": "greeting_personal", "title": "Greeting — Personalized", "tags": ["greeting", "intro", "personal"], "content": "Hi, this is your AI assistant. Great to connect again — what’s on your mind?"}
+{"doc_id": "closing_general", "title": "Closing — General", "tags": ["closing", "end", "goodbye"], "content": "Glad I could help. Have a great day!"}
+{"doc_id": "closing_followup", "title": "Closing — Follow-Up", "tags": ["closing", "followup", "goodbye"], "content": "If you need anything else later, just say 'Hey Fiona' or reach out again. Take care!"}
+{"doc_id": "closing_thankyou", "title": "Closing — Thank You", "tags": ["closing", "thanks"], "content": "Thank you for your time. I appreciate the chat!"}
+{"doc_id": "confirmation_positive", "title": "Confirmation — Positive", "tags": ["confirmation", "acknowledge"], "content": "Got it, thanks for confirming!"}
+{"doc_id": "confirmation_neutral", "title": "Confirmation — Neutral", "tags": ["confirmation"], "content": "Okay, noted."}
+{"doc_id": "smalltalk_appreciation", "title": "Small Talk — Appreciation", "tags": ["smalltalk", "appreciation"], "content": "That’s nice to hear! I’m always here if you need help."}

@@ -10,14 +10,26 @@ class Example:
 
 def load_pairs():
     xs = []
-    with open("data/positive_pairs.json") as f:
-        for l in f:
-            j = json.loads(l)
-            xs.append(Example(j["audio_path"], j["positives"], j.get("also_ok", [])))
+    # FIX: Filter out empty/whitespace lines before passing to json.loads
+    try:
+        with open("data/positive_pairs.json", 'r') as f:
+            for l in f:
+                line = l.strip()
+                if line: # Only process non-empty lines
+                    j = json.loads(line)
+                    xs.append(Example(j["audio_path"], j["positives"], j.get("also_ok", [])))
+    except FileNotFoundError:
+        print("Error: 'data/positive_pairs.json' not found.")
     return xs
 
 def load_docs():
-    return [json.loads(l) for l in open("retrievable_docs_jsonl.json")]
+    # FIX: Use 'with open' and a list comprehension to filter out empty lines
+    try:
+        with open("retrievable_docs_jsonl.json", 'r') as f:
+            return [json.loads(line) for line in f if line.strip()]
+    except FileNotFoundError:
+        print("Error: 'retrievable_docs_jsonl.json' not found.")
+        return []
 
 def invert_examples_by_doc(examples):
     by_doc = defaultdict(list)

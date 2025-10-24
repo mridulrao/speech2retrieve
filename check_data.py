@@ -1,8 +1,20 @@
 import os, json
 from collections import Counter
 
-docs = {j["doc_id"]: j for j in map(json.loads, open("retrievable_docs_jsonl.json"))}
-pairs = list(map(json.loads, open("data/positive_pairs.json")))
+
+with open("retrievable_docs_jsonl.json", 'r') as f:
+    docs = {j["doc_id"]: j for j in (json.loads(line) for line in f if line.strip())}
+
+
+try:
+    with open("data/positive_pairs.json", 'r') as f:
+        pairs = [json.loads(line) for line in f if line.strip()]
+except FileNotFoundError:
+    # Handle the case where the 'data' directory or file doesn't exist
+    print("Error: The file 'data/positive_pairs.json' was not found.")
+    # Exit or set pairs to an empty list to continue running the rest of the checks
+    pairs = [] 
+
 counts = Counter()
 missing = []
 

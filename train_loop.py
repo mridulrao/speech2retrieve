@@ -6,7 +6,7 @@ TEXT_MODEL = "intfloat/e5-small-v2"
 AUDIO_MODEL = "facebook/wav2vec2-base"
 SR = 16000
 EMB_DIM = 384
-TAU = 0.07
+TAU = 0.05  # Was 0.07
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 # --- Towers ---
@@ -53,12 +53,12 @@ best_loss = float('inf')
 patience_counter = 0
 PATIENCE = 50
 
-for step in range(600):
+for step in range(2000): # Was 600
     # Switch to training mode
     txt_enc.train()
     aud_enc.train()
     
-    doc_ids, batch_audios = make_batch(examples, docs_by_id, B=3, R=2)
+    doc_ids, batch_audios = make_batch(examples, docs_by_id, B=8, R=4)  # Was B=3, R=2
     
     # Text side
     texts = [format_doc(docs_by_id[i]) for i in doc_ids]
